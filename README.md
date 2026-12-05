@@ -15,7 +15,7 @@
 
 ## Intro
 
-AI-SCRM is the reference implementation of the AI-SCS (AI Supply Chain Security) standard for securing AI infrastructure. It provides production-ready tools to document, sign, and validate AI system components—protecting against model backdooring, dataset poisoning, unauthorized tool activation, and supply chain attacks.
+AI-SCRM is the reference implementation of the AI-SCS (AI Supply Chain Standard) for securing the supply chain of your AI infrastructure. It provides production-ready tools to document, sign, and validate AI system components, protecting against model backdooring, dataset poisoning, unauthorized tool activation, and supply chain attacks. AI-SCRM creates an AIBOM or AI Bill Of Materials, that represents the inventory of AI assets within your environment. By using the AIBOM as the trust anchor, AI-SCRM will identify unauthorized changes to AI assets, including the use of Shadow AI.
 
 AI-SCRM is intended to:
 * Auto-discover models, MCP servers, libraries, and prompts with one command
